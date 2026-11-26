@@ -107,13 +107,6 @@ body {
   display: block;
 }
 
-/* Grey stand-in until real photos exist. */
-#content .placeholder-img {
-  width: 130px;
-  height: 130px;
-  background: #e5e5e5;
-}
-
 #content .post h2 {
   margin-top: 0;
 }

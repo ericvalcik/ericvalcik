@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = { title: "About" };
 
 export default function About() {
   return (
     <>
-      <div className="placeholder-img" />
+      <Image src="/erix.png" alt="erix" width={100} height={100} priority />
 
       <p>
         I live in Lorem Ipsum and mainly work on <a href="#">Example Co</a>,
